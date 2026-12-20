@@ -1,0 +1,672 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1000px;
+    margin: auto;
+}
+.card {
+    height: 250px;
+    width: 400px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+}
+
+.card1{
+ position: relative;
+ border: 2px solid red;  
+ overflow: hidden;
+ text-align: center;
+
+}
+
+.card1 img{
+    height: 100%;
+    width: 100%;
+    border-radius: 18px;
+  object-fit: cover;
+}
+
+.card1>div{
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 50px;
+    position: absolute;
+    bottom: -50px;
+    transition: 1s;
+
+}
+
+.card1:hover.card1>div{
+bottom: 0;
+}
+
+.card2{
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+   position: relative;
+   overflow: hidden;
+}
+
+.T03{
+    background-color: black;
+    color: white;
+    margin: 15px;
+    width: 50px;
+    padding: 15px;
+  
+    border-radius: 18px;
+
+}
+
+.T03cards{
+    top: 0;
+    right: -100px;
+    position: absolute;
+      transition: 1s;
+}
+
+.card2:hover .T03cards{
+    top: 0;
+    right: 0;
+}
+
+.card3{
+background-color: gray;
+/* overflow: hidden; */
+position: relative;
+}  
+
+.T04{
+    background-color: black;
+    color: white;
+    margin: 15px;
+    width: fit-content;
+    padding: 15px;
+    border-radius: 18px;
+
+}
+
+.T04menu{
+    background-color: white;
+    border-radius: 18px;
+position: absolute;
+top: 10px;
+color: black;
+  padding: 15px;
+  opacity: 0;
+  transition: 100ms;
+}
+
+.card3:hover .T04menu
+{
+    top: 80px;
+opacity: 1;
+}
+
+.T04 h3{
+    height: 50px;
+}
+
+.card8{
+    background-image: url(./images/8.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.T08{
+    color: white;
+    text-align: center;
+    height: 50px;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+    position: absolute;
+    bottom: -50px;
+    transition: 400ms;
+}
+
+
+.card8:hover .T08{
+    bottom: 0;
+}
+
+.card9{
+background-image: url(/images/9.jpg);
+background-size: cover;
+background-position: center;
+ /* z-index: 1; */
+ position: relative;
+ overflow: hidden;
+}
+
+.T09{
+    color: white;
+    text-align: center;
+    width: 100%;
+ opacity: 0;
+     height: 100px;
+  position: absolute;
+  bottom: -100px;
+  transition: 500ms;
+}
+
+
+.T09 button{
+    background-color:slategray;
+   color: white;
+   padding: 15px;
+   border-radius: 10%;
+}
+
+.card9:hover .T09{
+bottom: 10%;
+ opacity: 1;
+}
+
+.card11{
+     background-color: gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+   position: relative;
+   overflow: hidden;
+   font-size: 30px;
+   padding: 20px;
+}
+
+.T11{
+    background-color: blue;
+    width: 0%;
+    height: 10px;
+    transition: 500ms;
+}
+
+.card11:hover .T11{
+width: 100%;
+}
+
+.card13{
+     background-color: gray;
+    /* display: flex; */
+   position: relative;
+
+ 
+  /* align-items: center; */
+   padding: 20px;
+gap: 20px;
+}
+
+.card13 ul{
+ list-style-type: none;
+
+}
+
+.T13{
+    border-radius: 10%;
+    padding: 15px;
+     background-color: white;
+     opacity: 0;
+     transition: 100ms;
+     position: absolute;
+     top: -100px;
+     left: 100px;
+}
+
+.T13 h4,h3{
+    font-size: 20px;
+}
+
+.card13:hover .T13{
+    opacity: 1;
+    top: 100px;
+}
+
+.card13heading{
+    position: absolute;
+    top: 40%;
+width: 100px;
+}
+
+.card14{
+     background-color: gray;
+font-size: 25px;
+   position: relative;
+overflow: hidden;
+}
+
+.card14heading{
+      height: 100%;
+    width: 100%;
+    z-index: 10;
+       display: flex;
+   align-items: center;
+   justify-content: center;
+}
+.T14{
+    background-color: blue;
+    color: white;
+    height: 100%;
+    width: 100%;
+    z-index: 100;
+       display: flex;
+       flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   position: absolute;
+   bottom: -250px;
+   border-radius: 18px;
+   transition: 600ms;
+}
+
+.card14:hover .T14{
+    bottom: 0;
+}
+
+.card16{
+     background-color: gray;
+
+display: flex;
+justify-content: center;
+align-items: center;
+   /* position: relative; */
+/* overflow: hidden;  */
+}
+
+.card16 button{
+    font-size: 25px;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid black;
+    transition: 600ms;
+    position: relative;
+    z-index: 10;
+    overflow: hidden;
+}
+
+.card16 button span{
+    z-index: 2;
+    position: relative;
+}
+.card16 button  .blue{
+    background-color: blue;
+    transition: 1s;
+    width: 0%;
+    height: 100%;
+    z-index: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: inherit;
+}
+
+.card16 button:hover .blue{
+width: 100%;
+}
+
+.card16 button:hover span{
+        color: white;
+}
+
+.card17{
+     background-color: gray;
+
+display: flex;
+justify-content: center;
+align-items: center;
+   
+}
+
+.card17 button{
+    background-color: black;
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    font-size: 20px;
+   
+}
+
+.card17 button span .fa-arrow-right{
+     transition: 1s;
+}
+
+.card17 button:hover .fa-arrow-right{
+transform: translateX(20px);
+}
+
+.card18{
+    background-image: url(/images/18.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.whiteBorder{
+ position: absolute;
+    border: 4px solid white;
+    height: 50px;
+    width: 50px;
+    opacity: 0;
+    transition: 1s;
+}
+
+.whiteBorder1{
+
+     top: 10px;
+    left: 10px;
+    transform-origin: top left;
+    border-bottom: 0;
+    border-right: 0;
+}
+
+.whiteBorder2{
+    top: 10px;
+    right: 10px;
+    transform-origin: top right;
+    border-bottom: 0;
+    border-left: 0;
+}
+
+.whiteBorder3{
+    bottom: 10px;
+    left: 10px;
+    transform-origin: left bottom;
+    border-top: 0;
+    border-right: 0;
+}
+
+.whiteBorder4{
+    bottom: 10px;
+    right: 10px;
+    transform-origin: right bottom;
+    border-top: 0;
+    border-left: 0;
+}
+
+.card18:hover .whiteBorder{
+    opacity: 1;
+  
+}
+
+.card19{
+    background-image: url(/images/18.jpg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.whitebox{
+    height: 100%;
+    width: 60px;
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: skewX(-30deg);
+    top: 0;
+    left: -100%;
+    transition: 1s;
+}
+
+.card19:hover .whitebox{
+left: 120%;
+}
+
+.card20{
+    
+    overflow: hidden; 
+    position: relative;
+}
+.card20 img{
+    height: 100%;
+    width: 100%;
+    transition: 1s;
+    object-fit: cover;
+    position: absolute;
+}
+
+.card20  .whiteShoe{
+    transform: translateX(100%);
+}
+
+.card20:hover  .whiteShoe{
+    transform: translateX(0);
+}
+
+
+.card21image
+{
+    filter: grayscale(100%);
+   height: 100%;
+   width: 100%;
+   border-radius: inherit;
+   transition: 600ms;
+}
+
+.card21:hover .card21image{
+filter: grayscale(0%);
+}
+
+.card22{
+background-color: gray;
+
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.card22 button{
+    background-color: black;
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    font-size: 20px;
+   
+}
+
+.card22 button span .fa-arrow-down{
+     transition: 1s;
+}
+
+.card22 button:hover .fa-arrow-down{
+transform: translateY(20px);
+}
+
+.card23{
+background-color: gray;
+
+position: relative;
+}
+
+.blueSquare23{
+    height: 60px;
+    width: 60px;
+    background-color: blue;
+    border-radius: 50%;
+    position: absolute;
+    top: calc(50% - 30px);
+    left: 0;
+    transition: 1s;
+}
+
+
+.card23:hover .blueSquare23{
+   left: calc( 100% - 60px);
+}
+
+.card24{
+    background-color: gray;
+position: relative;
+}
+
+.yellowSquare24{
+     height: 60px;
+    width: 60px;
+    background-color: orange;
+  
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 1s;
+}
+
+
+.card24:hover .yellowSquare24{
+   left: calc( 100% - 60px);
+   top: calc( 100% - 60px);
+}
+
+.yellowSquare24{
+     height: 60px;
+    width: 60px;
+    background-color: orange;
+  
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 1s;
+}
+
+.card25{
+    background-color: gray;
+position: relative;
+}
+
+.blueSquare25{
+     height: 60px;
+    width: 60px;
+    background-color: blue;
+  
+    position: absolute;
+   top: calc(50% - 30px);
+   left: calc(50% - 30px);
+    transition: 1s;
+}
+
+.card25:hover .blueSquare25:nth-child(1){
+     top: 0;
+    left: 0;
+}
+
+.card25:hover .blueSquare25:nth-child(2){
+     top: 0;
+ left: calc(100% - 60px)
+}
+
+.card25:hover .blueSquare25:nth-child(3){
+   top:calc(100% - 60px);
+    left: 0;
+}
+
+.card25:hover .blueSquare25:nth-child(4){
+   top: calc(100% - 60px);
+   left: calc(100% - 60px);
+}
+
+.card26{
+    background-color: gray;
+position: relative;
+color: white;
+
+}
+
+.blueSquare26{
+     height: 60px;
+    width: 60px;
+    background-color: blue;
+    top: calc(50% - 30px);
+    left: 0;
+    position: absolute;
+    transition: 1s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.orangeSquare26{
+     height: 60px;
+    width: 60px;
+    background-color: orange;
+    top: calc(50% - 30px);
+    left: calc(100% - 60px);
+    position: absolute;
+    transition: 1s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card26:hover .blueSquare26{
+    left: calc(100% - 60px);
+}
+
+.card26:hover .orangeSquare26{
+    left: 0;
+}
+
+.card27{
+      
+position: relative;
+ background-color:#e2e8f0;
+overflow: hidden;
+}
+
+.card27>div:nth-child(1){
+    color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    
+}
+
+.grayshuttter27l{
+    height: 100%;
+   background-color: slategray;
+    position: absolute;
+    transition: 1s;
+    width: 199px;
+    top: 0;
+    left: 0;
+}
+
+.grayshuttter27r{
+    height: 100%;
+   background-color: slategray;
+   position: absolute;
+    transition: 1s;
+    width: 199px;
+    top: 0;
+    right: 0;
+}
+
+.card27:hover .grayshuttter27l{
+    left: -100%;
+}
+
+.card27:hover .grayshuttter27r{
+    right:  -100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
